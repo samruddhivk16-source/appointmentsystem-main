@@ -1,0 +1,110 @@
+.doctors-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.doctors-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Tablet responsive */
+@media (max-width: 1024px) {
+  .doctors-container {
+    padding: 15px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .doctors-container {
+    margin: 30px 15px;
+    padding: 15px;
+  }
+
+  .doctors-container h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .doctors-container {
+    margin: 20px 10px;
+    padding: 10px;
+  }
+
+  .doctors-container h1 {
+    font-size: 20px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

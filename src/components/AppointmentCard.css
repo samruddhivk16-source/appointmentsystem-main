@@ -1,0 +1,134 @@
+.appointment-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.appointment-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.appointment-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.appointment-card.booked {
+  border-left: 4px solid #4caf50;
+  background-color: #f1f8f4;
+}
+
+.appointment-card.completed {
+  border-left: 4px solid #2196f3;
+  background-color: #f1f7ff;
+}
+
+.appointment-card.cancelled {
+  border-left: 4px solid #f44336;
+  background-color: #fef5f5;
+}
+
+.appointment-card button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin: 5px 5px 5px 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+}
+
+.appointment-card button:hover {
+  background-color: #0056b3;
+}
+
+.appointment-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.appointment-actions .payment-btn,
+.appointment-actions .cancel-btn {
+  /* match original button sizing */
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+  /* no flex grow to keep natural size */
+  flex: 0;
+}
+
+.appointment-actions .payment-btn {
+  background-color: #4caf50;
+}
+
+.appointment-actions .payment-btn:hover {
+  background-color: #45a049;
+}
+
+.appointment-actions .cancel-btn {
+  background-color: #f44336;
+}
+
+.appointment-actions .cancel-btn:hover {
+  background-color: #da190b;
+}
+
+/* Tablet responsive */
+@media (max-width: 768px) {
+  .appointment-card {
+    padding: 15px;
+    margin: 8px 0;
+  }
+
+  .appointment-card p {
+    font-size: 13px;
+  }
+
+  .appointment-actions {
+    gap: 8px;
+  }
+
+  .appointment-card button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .appointment-card {
+    padding: 12px;
+    margin: 6px 0;
+  }
+
+  .appointment-card p {
+    font-size: 12px;
+    margin: 6px 0;
+  }
+
+  .appointment-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .appointment-card button {
+    padding: 10px 12px;
+    font-size: 11px;
+    margin: 0;
+    width: 100%;
+  }
+}
